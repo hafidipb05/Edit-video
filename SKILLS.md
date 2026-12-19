@@ -149,6 +149,56 @@ Local layout used on the original machine:
 - Notes/limits: English-prose focus — adapt carefully for Malay/Thai
   captions/scripts; edits for human readers, not a detector evader.
 
+### 8. Instagram Agent — เขียนคอนเทนต์/วางแผนโพสต์
+
+- Purpose: 13 writing/planning sub-skills (reel hooks/scripts, captions,
+  carousels, stories, profile audit, weekly plan, comments/DM drafts,
+  repurposing) + 5 local stdlib-only Python tools.
+- Upstream: https://github.com/Jakeschincariol/instagram-agent-skill
+- Pinned: **v1.0.0**, commit `d03c56bb598be770c60b201f94237e5d1a4268a6`,
+  **MIT**.
+- Our notes: [`skills/instagram-agent/`](skills/instagram-agent/).
+- Notes/limits: **writing only** — no login, credentials, scraping or
+  auto-posting. Use a native connector for account actions.
+  `templates/voice.md` not filled in yet.
+
+### 9. Grill Me — จี้ถามก่อนตัดสินใจ
+
+- Purpose: relentless plan/decision interview in numbered rounds, each
+  question with a recommended answer; facts looked up, decisions stay
+  with the owner; act only after shared understanding is confirmed.
+- Upstream: https://github.com/mattpocock/skills
+- Pinned: **v1.3.2**, commit `6634aff3416b6cd9cc6ac825ab68349096ff35eb`,
+  **MIT**. Skill files: `skills/productivity/grill-me/` +
+  `skills/productivity/grilling/` upstream.
+- Our notes: [`skills/grill-me/`](skills/grill-me/).
+- Notes/limits: user-invoked only (`disable-model-invocation: true`
+  upstream); no hooks/auto-run.
+
+### 10. Reanimate — แกะแอนิเมชันทีละเฟรม
+
+- Purpose: reverse-engineer an animation from a live URL, screen
+  recording, video, GIF or Lottie frame by frame → motion spec
+  (timing/stagger/easing) → rebuild in our stack → frame-compare verify.
+- Upstream: https://github.com/NiazMorshed2007/reanimate
+- Pinned: commit `3f7a55a2986a84ca2173e86ee9127eefe31d046d`, **MIT**.
+  Skill files upstream at `skills/reanimate/`.
+- Our notes: [`skills/reanimate/`](skills/reanimate/).
+- Notes/limits: needs Bun 1.1+ (1.4.4 present); first-use setup
+  (~250MB Playwright Chromium + static ffmpeg) **not run yet**.
+  Style-only rule: learn motion, original content, no reference
+  logos/credits/watermarks.
+
+## Categories & workflow — หมวดหมู่และวิธีทำงาน
+
+Content is organised in 7 categories (Finance Style A–E, Motion
+Graphics Style F, Talking Head, Raw Edit, Reference, Writing, Design),
+each with `Assets/{Images,Voiceover,SFX,Music}` folders for owner-supplied
+components. See [CATEGORIES.md](CATEGORIES.md) and
+[SUPERPOWERS-WORKFLOW.md](SUPERPOWERS-WORKFLOW.md).
+Rules: ask before using a skill/category; references are style only,
+never copy; no reference logos/credits/watermarks.
+
 ## Engines & tools — เครื่องมือเบื้องหลัง
 
 | Tool | Version (tested) | Use |

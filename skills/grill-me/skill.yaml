@@ -1,0 +1,8 @@
+name: "grill-me"
+title: "Grill Me (relentless plan/decision interview)"
+description: "Use when the owner asks to be grilled (grill me / ซักถาม / จี้ถาม) or wants a plan, decision, design, or video-editing direction stress-tested before committing: map the decision tree, ask the frontier of open questions in numbered rounds each with a recommended answer, look up facts yourself, and act only after shared understanding is confirmed. mattpocock/skills v1.3.2 (MIT): grill-me entry + grilling procedure, both bundled. On-demand, user-invoked — see LOCAL-NOTES.md."
+category: "Productivity"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

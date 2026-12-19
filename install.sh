@@ -51,6 +51,9 @@ if [ "${1:-}" = "--with-skills" ]; then
   clone_pinned impeccable https://github.com/pbakaus/impeccable 46fe6de8d5e75961bf8c950f2b6126ca9044c7a6
   clone_pinned superpowers https://github.com/obra/superpowers 522986dabe61efd8bee711a6ffe30df679cf6195
   clone_pinned humanizer https://github.com/blader/humanizer a7d8ee075f06e624024beac0d4485b179a5e16ab
+  clone_pinned instagram-agent-skill https://github.com/Jakeschincariol/instagram-agent-skill d03c56bb598be770c60b201f94237e5d1a4268a6
+  clone_pinned mattpocock-skills https://github.com/mattpocock/skills 6634aff3416b6cd9cc6ac825ab68349096ff35eb
+  clone_pinned reanimate https://github.com/NiazMorshed2007/reanimate 3f7a55a2986a84ca2173e86ee9127eefe31d046d
   echo "Skill repos cloned into $TOOLS (see SKILLS.md for per-skill setup;"
   echo "Ghost Editor library, rea-video venv and Impeccable engine are separate steps)."
 fi

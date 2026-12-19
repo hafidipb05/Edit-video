@@ -13,11 +13,24 @@
 
 ## สกิลทั้งหมด (Skills)
 
-สกิลที่ติดตั้งใช้กับชุดนี้ 7 ตัว — Ghost Editor, Motion Video,
-Short clip from reference, rea-video, Impeccable, Superpowers, Humanizer
+สกิลที่ติดตั้งใช้กับชุดนี้ 10 ตัว — Ghost Editor, Motion Video,
+Short clip from reference, rea-video, Impeccable, Superpowers, Humanizer,
+Instagram Agent, Grill Me, Reanimate
 พร้อมแหล่งที่มา เวอร์ชันที่ล็อกไว้ และวิธีติดตั้งซ้ำ อยู่ใน [SKILLS.md](SKILLS.md)
 ไฟล์ wrapper ของเราอยู่ในโฟลเดอร์ `skills/` (โค้ดต้นฉบับไม่เก็บใน repo
 ให้โคลนจากต้นฉบับตาม commit ที่ระบุใน SKILLS.md)
+
+## หมวดคอนเทนต์ (Categories)
+
+งานแยกเป็น 7 หมวด — Finance (Style A–E), Motion Graphics (Style F),
+Talking Head, Raw Edit, Reference, Writing, Design — แต่ละหมวด/สไตล์มี
+โฟลเดอร์ `Assets/` แยก `Images`, `Voiceover`, `SFX`, `Music`
+สำหรับวางองค์ประกอบของตัวเอง รายละเอียดใน [CATEGORIES.md](CATEGORIES.md)
+วิธีทำงานประจำอยู่ใน [SUPERPOWERS-WORKFLOW.md](SUPERPOWERS-WORKFLOW.md)
+
+กฎสำคัญ: **ถามก่อนใช้สกิล/หมวดทุกครั้ง** (ทวนหมวด + สกิล + สิ่งที่จะทำ
+รอเจ้าของยืนยันก่อนเริ่ม) ต้นแบบเป็น **สไตล์เท่านั้น ไม่ก๊อป**
+ไม่มีโลโก้/เครดิต/ลายน้ำของต้นแบบในงานของเรา
 
 > หมายเหตุ: ตัวโปรแกรมที่ติดตั้งแล้ว (`.venv`, ไฟล์ binary) ไม่ได้เก็บใน Git
 > repo นี้เก็บสคริปต์และรายการแพ็กเกจไว้ รัน `install.sh` ครั้งเดียวเพื่อติดตั้งทุกอย่าง

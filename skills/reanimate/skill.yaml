@@ -1,0 +1,8 @@
+name: "reanimate"
+title: "Reanimate (animation reverse-engineering, frame-by-frame)"
+description: "Use when the owner wants an animation's motion learned/rebuilt from a reference (live URL, screen recording, mp4/mov/webm, GIF, Lottie, prototype export): capture frame by frame, write a motion spec (trigger, timing, stagger, easing), rebuild in our stack (Remotion/HyperFrames/web), record and verify against the reference frame by frame. NiazMorshed2007/reanimate (MIT, commit 3f7a55a). STYLE-ONLY rule: learn timing/easing/layout motion, original content, no reference logos/credits/watermarks — see LOCAL-NOTES.md. Ask before using (category + skill + plan). First-use setup (Playwright Chromium + static ffmpeg ~250MB) NOT run yet; Bun 1.4.4 present."
+category: "Motion Graphics"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

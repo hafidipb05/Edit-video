@@ -1,0 +1,8 @@
+name: "instagram-agent"
+title: "Instagram Agent (content writing pack)"
+description: "Instagram content writing/planning: 13 sub-skills (ig-reel hooks/scripts/beat sheets, ig-viral research, ig-caption, ig-carousel, ig-story, ig-profile score, ig-plan, ig-human humanizer, ig-comment, ig-reply, ig-dm, ig-repurpose, ig-audit) with 5 local no-dependency Python tools. Jakeschincariol/instagram-agent-skill v1.0.0 (MIT). Writing only — never posts, logs in, or automates Instagram; use the native Muse Instagram connector for publishing/insights. See LOCAL-NOTES.md."
+category: "Social"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
