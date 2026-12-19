@@ -13,3 +13,6 @@ thumbs/
 *.srt
 *.vtt
 .DS_Store
+node_modules/
+.hyperframes/
+renders/
