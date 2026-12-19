@@ -1,0 +1,6 @@
+# Short-video editing tools (tested 2026-12-19 on Python 3.12)
+faster-whisper>=1.0,<2.0
+# faster-whisper 1.2.1 breaks with PyAV >=16 (av.open metadata_errors removed)
+av>=11,<16
+opencv-python-headless>=4.8
+yt-dlp
