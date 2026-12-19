@@ -11,6 +11,14 @@
 | Remotion | สร้างวิดีโอด้วย React (ตัวหนังสือ/การ์ดเคลื่อนไหว เรนเดอร์เป็น MP4) |
 | HyperFrames | สร้างวิดีโอจาก HTML/CSS/GSAP (ของ HeyGen, Apache-2.0) |
 
+## สกิลทั้งหมด (Skills)
+
+สกิลที่ติดตั้งใช้กับชุดนี้ 7 ตัว — Ghost Editor, Motion Video,
+Short clip from reference, rea-video, Impeccable, Superpowers, Humanizer
+พร้อมแหล่งที่มา เวอร์ชันที่ล็อกไว้ และวิธีติดตั้งซ้ำ อยู่ใน [SKILLS.md](SKILLS.md)
+ไฟล์ wrapper ของเราอยู่ในโฟลเดอร์ `skills/` (โค้ดต้นฉบับไม่เก็บใน repo
+ให้โคลนจากต้นฉบับตาม commit ที่ระบุใน SKILLS.md)
+
 > หมายเหตุ: ตัวโปรแกรมที่ติดตั้งแล้ว (`.venv`, ไฟล์ binary) ไม่ได้เก็บใน Git
 > repo นี้เก็บสคริปต์และรายการแพ็กเกจไว้ รัน `install.sh` ครั้งเดียวเพื่อติดตั้งทุกอย่าง
 

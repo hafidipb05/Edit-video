@@ -1,0 +1,5 @@
+name: "ghost_editor"
+title: "Ghost Editor (talking-head reels)"
+description: "Edit a raw talking-head recording into a finished vertical 1080x1920 reel for TikTok, Reels or Shorts with Ghost Editor (kurbaitaev/ghost-editor v0.5.0, installed locally): best-take selection, pause trimming, word-timed captions, motion scenes, SFX/music and 21 named styles. Use when Layla shares a talking-to-camera take and asks to edit it into a reel, add captions, remove pauses, pick best takes, or use a named Ghost Editor style."
+category: "Media"
+include_in_prompt: false

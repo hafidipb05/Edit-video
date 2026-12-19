@@ -1,0 +1,8 @@
+name: "humanizer"
+title: "Humanizer (remove AI writing patterns)"
+description: "Use to rewrite AI-sounding text so it reads like the writer without changing what it says: editing or reviewing prose for AI tells (not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, filler), humanizing TikTok captions/scripts, or matching a writer's voice from a sample. Humanizer v5.0.0 by blader (MIT): 26 patterns from Wikipedia's Signs of AI writing. English-prose focus — see LOCAL-NOTES.md before applying to Malay/Thai."
+category: "Writing"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

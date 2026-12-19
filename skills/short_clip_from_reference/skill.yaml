@@ -1,0 +1,8 @@
+name: "short_clip_from_reference"
+title: "Short Clip From a Reference"
+description: "Make a vertical TikTok or Reels style clip in the style of a reference account or video, with voiceover, subtitles and a ready to copy caption, when the user shares a reference link or asks for a clip like one they saw."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

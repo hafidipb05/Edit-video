@@ -1,0 +1,8 @@
+name: "rea-video"
+title: "rea-video (reverse-engineer any video)"
+description: "Use to reverse-engineer a reference video shot by shot: was each shot filmed, AI-generated, 3D/2D animated, code/template rendered, screen-recorded or a still, plus overlay packaging (subtitle timeline, stickers, titles), audio breakdown (voice/music/SFX) and an executable remake plan. Outputs VIDEO.md + report + storyboard.jpg. rea-video v0.1.0 by JuneYaooo (Apache-2.0). Use when Layla shares a reference clip and asks how it was made, whether it is AI, or how to remake it in her style. See LOCAL-NOTES.md for the local CLI path and offline workflow."
+category: "Video"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

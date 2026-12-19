@@ -35,3 +35,22 @@ echo "Installed. Verify:"
 ffmpeg -version | head -n1
 if [ -x node_modules/.bin/remotion ]; then ./node_modules/.bin/remotion --version 2>/dev/null | head -n1 || true; fi
 if [ -x node_modules/.bin/hyperframes ]; then ./node_modules/.bin/hyperframes --version; fi
+
+# Optional: clone pinned skill repos (see SKILLS.md). Opt-in only:
+#   bash install.sh --with-skills
+if [ "${1:-}" = "--with-skills" ]; then
+  TOOLS="${TOOLS:-$HOME/workspace/tools}"
+  mkdir -p "$TOOLS"
+  clone_pinned() { # name url commit
+    if [ ! -d "$TOOLS/$1/.git" ]; then git clone "$2" "$TOOLS/$1"; fi
+    git -C "$TOOLS/$1" checkout "$3"
+  }
+  clone_pinned ghost-editor https://github.com/kurbaitaev/ghost-editor 3f0fd7dd32f78b1d75542fbc7d3ff9e673b5c130
+  clone_pinned motion-video-skill https://github.com/bestagentkits/motion-video-skill a73702b893a3a5462804b5b844c6080e76f69275
+  clone_pinned rea-video https://github.com/JuneYaooo/rea-video 951275620a906f2aa16bd071af1c50aecc89be0d
+  clone_pinned impeccable https://github.com/pbakaus/impeccable 46fe6de8d5e75961bf8c950f2b6126ca9044c7a6
+  clone_pinned superpowers https://github.com/obra/superpowers 522986dabe61efd8bee711a6ffe30df679cf6195
+  clone_pinned humanizer https://github.com/blader/humanizer a7d8ee075f06e624024beac0d4485b179a5e16ab
+  echo "Skill repos cloned into $TOOLS (see SKILLS.md for per-skill setup;"
+  echo "Ghost Editor library, rea-video venv and Impeccable engine are separate steps)."
+fi

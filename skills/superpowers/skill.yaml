@@ -1,0 +1,8 @@
+name: "superpowers"
+title: "Superpowers (dev methodology skills)"
+description: "Superpowers v7.1.0 by obra (Jesse Vincent): agentic software-development methodology — brainstorming, writing-plans, test-driven development (TDD), systematic debugging, subagent-driven development, dispatching parallel agents, executing plans, requesting/receiving code review, using git worktrees, finishing a development branch, verification before completion, writing skills. Umbrella skill routing to 15 bundled sub-skills under skills/. On-demand only: upstream always-on SessionStart bootstrap hook is NOT installed. See LOCAL-NOTES.md."
+category: "Development"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

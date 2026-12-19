@@ -1,0 +1,8 @@
+name: "impeccable"
+title: "Impeccable (design skill)"
+description: "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md). Impeccable v4.13.16 by pbakaus: 24 commands (shape, critique, audit, polish, bolder, quieter, animate, layout, typeset, adapt, harden, optimize, live, generate and more) plus a deterministic anti-pattern detector. See LOCAL-NOTES.md for local setup and telemetry-off instructions."
+category: "Design"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

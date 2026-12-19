@@ -1,0 +1,8 @@
+name: "motion-video"
+title: "Motion Video"
+description: "Produce beat-synced 1080p motion-graphic videos in HyperFrames (HTML + GSAP) with an AI voice-over, karaoke captions, SFX and generated music, in glass keynote or comic style. Use when the user asks for a launch/release/feature video, motion graphic, animated explainer or promo clip, or a restyle of an existing one."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

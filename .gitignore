@@ -16,3 +16,6 @@ thumbs/
 node_modules/
 .hyperframes/
 renders/
+library/
+*.onnx
+.cache/
